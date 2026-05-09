@@ -1,0 +1,6 @@
+﻿flask==3.0.3
+paho-mqtt==1.6.1
+sqlalchemy==2.0.30
+pandas==2.2.2
+matplotlib==3.9.0
+plotly==5.22.0
